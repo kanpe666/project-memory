@@ -1,0 +1,6 @@
+interface:
+  display_name: "项目记忆"
+  short_description: "按任务恢复项目进度、追踪科研创新、管理交接快照与本地知识库"
+  default_prompt: "使用 $project-memory 恢复当前项目的工作进度。"
+policy:
+  allow_implicit_invocation: true

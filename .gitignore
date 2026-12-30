@@ -1,0 +1,7 @@
+.project-memory/
+.project-knowledge/
+__pycache__/
+*.pyc
+*.db
+*.bak
+验证-*/
